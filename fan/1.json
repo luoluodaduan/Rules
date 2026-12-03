@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1202.jar;md5;78A10B371A368EAA289207B9E24F84F1",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1203.jar;md5;2CF506E38242C0F3E783A77CD3430AAF",
   "lives": [
     {
       "name": "牛播一",
@@ -313,10 +313,10 @@
       "changeable": 0
     },
     {
-      "key": "csp_AueteGuard",
-      "name": "雷蒙影视|🏝奥特(SP)",
+      "key": "csp_PianDiGuard",
+      "name": "雷蒙影视|🏝皮蛋(SP)",
       "type": 3,
-      "api": "csp_AueteGuard",
+      "api": "csp_PianDiGuard",
       "timeout": 10,
       "searchable": 1,
       "quickSearch": 1,
