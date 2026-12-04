@@ -4985,6 +4985,7 @@
 .qanote.com
 .qbittorrent.org
 .qcloud.com
+.qgcmz.com
 .qgirl.com.tw
 .qhigh.com
 .qi-gong.me
@@ -6714,6 +6715,7 @@
 .w3schools.com
 .waffle1999.com
 .wahas.com
+.waifulabs.com
 .waigaobu.com
 .waikeung.org
 .wailaike.net
@@ -7111,6 +7113,7 @@
 .xn--qxam
 .xn--rvc1e0am3e
 .xn--s9brj9c
+.xn--tiq30f9x7a5ym3tz.com
 .xn--u2u927b.com
 .xn--vuqv2cf7wzyig79c.com
 .xn--w4r85el8fhu5dnra
