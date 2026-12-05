@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1203.jar;md5;2CF506E38242C0F3E783A77CD3430AAF",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1204.jar;md5;0A4E2352C8641CAC09E518D1810C0986",
   "lives": [
     {
       "name": "牛播一",
@@ -138,7 +138,7 @@
       "timeout": 30,
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
+      "changeable": 0,
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
       }
@@ -414,32 +414,24 @@
       "ext": "Xxxg"
     },
     {
-      "key": "csp_HxqAmns",
-      "name": "雷蒙影视|🚀韩剧(SP)",
+      "key": "csp_AppPtbAmns_橘汁",
+      "name": "雷蒙影视|🍿橘汁(SP)",
       "type": 3,
-      "api": "csp_HxqAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "csp_JinPaiAmns",
-      "name": "雷蒙影视|🚀金牌(SP)",
-      "type": 3,
-      "api": "csp_JinPaiAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1
-    },
-    {
-      "key": "csp_NewGrV2Amns",
-      "name": "雷蒙影视|🚀秋天(SP)",
-      "type": 3,
-      "api": "csp_NewGrV2Amns",
+      "api": "csp_AppPtbAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "NewGrV2"
+      "ext": "Juzhi"
+    },
+    {
+      "key": "csp_AppPtbAmns_苹果",
+      "name": "雷蒙影视|🍿苹果(SP)",
+      "type": 3,
+      "api": "csp_AppPtbAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Xpguo"
     },
     {
       "key": "csp_AppV7Amns_师兄",
@@ -540,6 +532,34 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "AppV7Xhr"
+    },
+    {
+      "key": "csp_HxqAmns",
+      "name": "雷蒙影视|🚀韩剧(SP)",
+      "type": 3,
+      "api": "csp_HxqAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "csp_JinPaiAmns",
+      "name": "雷蒙影视|🚀金牌(SP)",
+      "type": 3,
+      "api": "csp_JinPaiAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
+    },
+    {
+      "key": "csp_NewGrV2Amns",
+      "name": "雷蒙影视|🚀冬天(SP)",
+      "type": 3,
+      "api": "csp_NewGrV2Amns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "NewGrV2"
     },
     {
       "key": "csp_DMlmmAmns",
@@ -674,16 +694,6 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama"
-    },
-    {
-      "key": "csp_JuzhiAmns",
-      "name": "雷蒙影视|🔆橘汁(SP)",
-      "type": 3,
-      "api": "csp_JuzhiAmns",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "ext": "Juzhi"
     },
     {
       "key": "csp_RbysAmns",
