@@ -1,11 +1,6 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1204.jar;md5;0A4E2352C8641CAC09E518D1810C0986",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1205.jar;md5;A2136D5D89D9C24526C6A864CD5327F1",
   "lives": [
-    {
-      "name": "牛播一",
-      "url": "http://127.0.0.1:9978/proxy?do=cctva",
-      "timeZone": "Asia/Shanghai"
-    },
     {
       "name": "搜集",
       "type": 0,
@@ -73,21 +68,6 @@
       "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/js/雷蒙资源.js?type=url&params=http://tv.850930.xyz/雷蒙资源静态.json$1"
     },
     {
-      "key": "csp_Jianpian_FM",
-      "name": "雷蒙影视|🏆荐片(SP)",
-      "api": "csp_JianpianFM",
-      "type": 3,
-      "playerType": "2",
-      "ext": "https://api.ztcgi.com"
-    },
-    {
-      "key": "drjs_荐片",
-      "name": "雷蒙影视|🏆荐片(DRPY)",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/libs/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/荐片.js"
-    },
-    {
       "key": "csp_GuaziAmns",
       "name": "雷蒙影视|⭐瓜子(SP)",
       "type": 3,
@@ -113,6 +93,13 @@
       "name": "雷蒙影视|🌱瓜子(PY)",
       "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/PY/app/瓜子影视.py"
+    },
+    {
+      "key": "drjs_荐片",
+      "name": "雷蒙影视|🏆荐片(DRPY)",
+      "type": 3,
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/libs/drpy2.min.js",
+      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/EXT/JS/荐片.js"
     },
     {
       "key": "csp_IkanBot",
@@ -382,19 +369,6 @@
       "filterable": 1
     },
     {
-      "key": "csp_MusicGuard",
-      "name": "雷蒙影视|🎙️易听(SP)",
-      "type": 3,
-      "api": "csp_MusicGuard",
-      "style": {
-        "type": "rect",
-        "ratio": 1
-      },
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "csp_XfdhAmns",
       "name": "雷蒙影视|🔥下饭(SP)",
       "type": 3,
@@ -424,14 +398,13 @@
       "ext": "Juzhi"
     },
     {
-      "key": "csp_AppPtbAmns_苹果",
-      "name": "雷蒙影视|🍿苹果(SP)",
+      "key": "csp_AppMqAmns",
+      "name": "雷蒙影视|🍿梦栖(SP)",
       "type": 3,
-      "api": "csp_AppPtbAmns",
+      "api": "csp_AppMqAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
-      "ext": "Xpguo"
+      "changeable": 1
     },
     {
       "key": "csp_AppV7Amns_师兄",
@@ -694,6 +667,16 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama"
+    },
+    {
+      "key": "csp_AppPtbAmns_苹果",
+      "name": "雷蒙影视|🔆苹果(SP)",
+      "type": 3,
+      "api": "csp_AppPtbAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "Xpguo"
     },
     {
       "key": "csp_RbysAmns",
@@ -1685,14 +1668,6 @@
       "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/libs/drpy2.min.js",
       "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/js/腾云驾雾[官].js"
-    },
-    {
-      "key": "csp_AList",
-      "name": "雷蒙影视|📜AList",
-      "type": 3,
-      "api": "csp_AList",
-      "searchable": 1,
-      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/T/a.json"
     },
     {
       "key": "py_火花_APP",
