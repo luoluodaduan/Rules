@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/ne7359/tvurl/main/xiaosa/spider.jar;md5;eed94600331e52c853b7d62f621967c8",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/ne7359/tvurl/main/xiaosa/spider.jar;md5;32b8a984bb4b303504fcf552c76fbbfc",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "sites": [
     {
@@ -594,7 +594,6 @@
       "type": 3,
       "ext": {
         "site": [
-          "https://www.whhyn.com",
           "https://www.zxfmj.com"
         ]
       }

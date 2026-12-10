@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1207.jar;md5;A0F87E9DEF2C5BAA3112B6C0FA5C5AEF",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1209.jar;md5;FB0062578091E40B491993EBB41448CE",
   "lives": [
     {
       "name": "搜集",
@@ -860,6 +860,16 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "music"
+    },
+    {
+      "key": "csp_HetunManju",
+      "name": "雷蒙影视|🐡河豚(SP)",
+      "type": 3,
+      "api": "csp_HetunManju",
+      "group": "短剧",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "csp_HongGuo",
