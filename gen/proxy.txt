@@ -923,6 +923,7 @@
 .busu.org
 .busytrade.com
 .buugaa.com
+.buygpt.pro
 .buzzhand.com
 .buzzhand.net
 .buzzorange.com
@@ -1300,6 +1301,7 @@
 .codeskulptor.org
 .cofacts.tw
 .coffeemanga.to
+.cohere.com
 .coinbase.com
 .coinbene.com
 .coinegg.com
