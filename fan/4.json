@@ -359,20 +359,6 @@
       "changeable": 1
     },
     {
-      "key": "Jrsjs",
-      "name": "⚽Jrs┃球迷",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/fantaiying7/EXT/main/drpy2.min.js",
-      "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/fantaiying7/EXT/main/jrk.js",
-      "style": {
-        "type": "list"
-      },
-      "timeout": 10,
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
-    },
-    {
       "key": "米搜",
       "name": "🦋米搜┃夸父",
       "type": 3,
@@ -578,12 +564,6 @@
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/ne7359/tvurl/main/js/优酷.js"
     },
     {
-      "key": "drpy_js_AnFuns",
-      "name": "动漫┃AnFuns[js]",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/ne7359/tvurl/main/js/AnFuns.js"
-    },
-    {
       "key": "drpy_js_NyaFun",
       "name": "动漫┃NyaFun[js]",
       "type": 3,
@@ -599,13 +579,6 @@
         "type": "oval",
         "ratio": 1.1
       }
-    },
-    {
-      "key": "drpy_js_短视频",
-      "name": "聚合┃短视频[js]",
-      "type": 3,
-      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/ne7359/tvurl/main/js/短视频.js",
-      "changeable": 0
     },
     {
       "key": "drpy_js_酷6网",
