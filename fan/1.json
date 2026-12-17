@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1215.jar;md5;0246C9BE60987CF9A3058048F78FF7E8",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1216.jar;md5;C061948BF7E2BA933CAD6C51C7C741CB",
   "lives": [
     {
       "name": "搜集",
@@ -607,6 +607,16 @@
       "quickSearch": 1,
       "changeable": 1,
       "ext": "Libvio"
+    },
+    {
+      "key": "csp_XfdjAmns",
+      "name": "雷蒙影视|📽️欢喜(SP)",
+      "type": 3,
+      "api": "csp_XfdjAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "genre": "shortdrama"
     },
     {
       "key": "csp_HHkkAmns",
