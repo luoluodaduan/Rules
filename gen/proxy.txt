@@ -1800,6 +1800,7 @@
 .efreenews.com
 .efukt.com
 .eg
+.ehgt.org
 .eic-av.com
 .eireinikotaerukai.com
 .eisbb.com
@@ -3217,6 +3218,7 @@
 .itiger.com
 .itigerup.com
 .itorrents.com
+.itsacg.com
 .itsaol.com
 .itshidden.com
 .itv
@@ -4342,6 +4344,7 @@
 .nga.mil
 .ngensis.com
 .ngodupdongchung.com
+.nhentai.com
 .nhentai.net
 .nhk
 .ni

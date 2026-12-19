@@ -1,29 +1,11 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1217.jar;md5;1F6F15511704442A1318962442D221B6",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1218.jar;md5;90AF6FEE5358C05C8DA784584BD7389C",
   "lives": [
     {
-      "name": "搜集",
+      "name": "电视",
       "type": 0,
-      "url": "https://tv.iill.top/m3u/Gather",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "MyTV",
-      "type": 0,
-      "url": "https://tv.iill.top/m3u/MyTV",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
-    },
-    {
-      "name": "主播",
-      "type": 0,
-      "url": "https://tv.iill.top/m3u/Live",
-      "ua": "okhttp/3.15",
-      "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "playerType": 2
     },
     {
       "name": "YOUTUBE榜单",
@@ -355,6 +337,18 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "csp_K9580Guard",
+      "name": "雷蒙影视|⚽九五(SP)",
+      "type": 3,
+      "api": "csp_K9580Guard",
+      "timeout": 10,
+      "searchable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "list"
+      }
     },
     {
       "key": "csp_YHDM",
@@ -1020,6 +1014,17 @@
       }
     },
     {
+      "key": "csp_Mhdy",
+      "name": "雷蒙影视|🎬猎手(SP)",
+      "type": 3,
+      "api": "csp_Mhdy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 20,
+      "ext": ""
+    },
+    {
       "key": "csp_Mahua",
       "name": "雷蒙影视|🍡麻花(SP)",
       "type": 3,
@@ -1114,6 +1119,24 @@
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
+    },
+    {
+      "key": "csp_AiZj",
+      "name": "雷蒙影视|📺爱追剧(SP)",
+      "type": 3,
+      "api": "csp_AiZj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "csp_NiuFan",
+      "name": "雷蒙影视|🐂牛番(SP)",
+      "type": 3,
+      "api": "csp_NiuFan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "csp_XiFanAcg",
