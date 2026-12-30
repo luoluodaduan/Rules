@@ -52,7 +52,10 @@ google.com
 twimg.edgesuite.net
 EOF
 
+curl -fsSL --connect-timeout 10 --retry 3 "https://raw.githubusercontent.com/Loyalsoldier/cn-blocked-domain/release/deduplicated-domains.txt" | sed -r 's/^\.//' >>"$TMP_DIR/domains.tmp"
+curl -fsSL --connect-timeout 10 --retry 3 "https://raw.githubusercontent.com/Loyalsoldier/cn-blocked-domain/release/domains.txt" | sed -r 's/^\.//' >>"$TMP_DIR/domains.tmp"
 curl -fsSL --connect-timeout 10 --retry 3 "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/tld-not-cn.txt" | sed -r 's/^\.//' >>"$TMP_DIR/domains.tmp"
+curl -fsSL --connect-timeout 10 --retry 3 "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/greatfire.txt" | sed -r 's/^\.//' >>"$TMP_DIR/domains.tmp"
 
 # 5. 去重并保存
 cat "$TMP_DIR/domains.tmp" temp/gfw_wiki.txt temp/gfw_custom.txt | sed -r 's/[[:blank:]]//g' | sed -r 's/\r/\n/g' | grep -vE '^(\s*)$' | sort -uf >dist/gfw.txt
