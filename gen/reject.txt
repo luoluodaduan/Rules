@@ -14810,6 +14810,7 @@
 .bjtrld.com
 .bjuaivwbdktzz.online
 .bjuojadykz.com
+.bjuser.jpush.cn
 .bjuvux.andgino.jp
 .bjvvqu.cn
 .bjwnarindcbnv.website
@@ -18192,6 +18193,8 @@
 .cdxwzqkuuacxl.site
 .cdymqigrkwzav.site
 .ce16f0cf56.com
+.ce3e75d5-ipv6.jpush.cn
+.ce3e75d5.jpush.cn
 .ce4f19e315.com
 .ce6498e264.com
 .ce9be386c2.com
@@ -20483,6 +20486,7 @@
 .config.config-factory.com
 .config.content-settings.com
 .config.inmobi.com
+.config.jpush.cn
 .config.parsely.com
 .config.push.sogou.com
 .config.uca.cloud.unity3d.com
@@ -42821,6 +42825,7 @@
 .im-x.jd.com
 .im0st6rwn.com
 .im25r8olb.com
+.im64.jpush.cn
 .image-ad.sm.cn
 .image.139y.com
 .image.37wan.cn
@@ -75945,6 +75950,7 @@
 .s.jandan.com
 .s.jimdo.com
 .s.jlminte.com
+.s.jpush.cn
 .s.justblinds.com
 .s.latam.cemex.com
 .s.lenovo.com
@@ -79326,6 +79332,7 @@
 .sirsplajp.com
 .sirupedspitz.click
 .sirupsdugdug.com
+.sis-ipv6.jpush.cn
 .sis8.premieremoisson.com
 .sisdtb.climatempo.com.br
 .sisseth.com
@@ -84788,6 +84795,8 @@
 .ssogkvsgjskhe.site
 .ssootnhnblbmcs.com
 .ssotlctvjiuei.site
+.ssp-sdk-api.jiguang.cn
+.ssp-sdk-status.jiguang.cn
 .ssp.08160.cn
 .ssp.1nmob.com
 .ssp.21ic.com
@@ -85626,6 +85635,7 @@
 .stats-dc1.frz.io
 .stats-dev.brid.tv
 .stats-factory.digitregroup.io
+.stats-ipv6.jpush.cn
 .stats-messages.gifs.com
 .stats-newyork1.bloxcms.com
 .stats-real-clients.zentech.gr
@@ -85990,6 +86000,7 @@
 .stats.jiosaavn.com
 .stats.jjude.com
 .stats.jkdesa.com
+.stats.jpush.cn
 .stats.jsbible.com
 .stats.jtrees.io
 .stats.jun-etan.com
@@ -94541,6 +94552,7 @@
 .tshuxi.bbqguys.com
 .tshvyovuuyxyh.site
 .tsihbeldtbuwr.space
+.tsis.jpush.cn
 .tsj0.madeindesign.com
 .tsk4.com
 .tsk5.com
@@ -96812,6 +96824,7 @@
 .user-clicks.com
 .user-metrics.onthemarket.com
 .user-red.com
+.user.jpush.cn
 .user.tiankongzudui.com
 .user.userguiding.com
 .userballot.com
