@@ -1,5 +1,5 @@
 {
-  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1230.jar;md5;0D8461B1D0FAC408F8C3D768D833870E",
+  "spider": "https://gh-proxy.org/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/J/lem1231.jar;md5;4C614FD4E3542BC2EF50346890A4B217",
   "lives": [
     {
       "name": "电视",
@@ -1307,6 +1307,20 @@
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
+    },
+    {
+      "key": "csp_YueTing",
+      "name": "雷蒙影视|🎧悦听(SP)",
+      "type": 3,
+      "api": "csp_YueTing",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "style": {
+        "type": "oval",
+        "ratio": 1
+      },
+      "ext": {}
     },
     {
       "key": "csp_QiShui",
